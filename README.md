@@ -17,7 +17,7 @@
   <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/profile-terminal-dark-mobile.svg" />
   <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/profile-terminal-light-mobile.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile-terminal-dark.svg" />
-  <img src="assets/profile-terminal-light.svg" width="100%" alt="About RockENZO: Core: Python, React, Vue, Elasticsearch, Docker and Streamlit. AI/ML: LangChain, LangGraph, Deep Agents, AutoGen, PyTorch, TensorFlow, scikit-learn, Pandas and NumPy. LLM tools: Codex, Claude Code, DeepSeek Harness, Hugging Face and Ollama." />
+  <img src="assets/profile-terminal-light.svg" width="100%" alt="About RockENZO: Core: Python, React, Vue, Elasticsearch, Docker and Streamlit. AI/ML: LangGraph, AutoGen, PyTorch, TensorFlow, scikit-learn, Pandas and NumPy. LLM tools: Codex, Claude Code, DeepSeek Harness, Hugging Face and Ollama." />
 </picture>
 
 <h3 id="-education--certification">
@@ -186,9 +186,7 @@
 <p align="center">
   <b>Resumable, verified, measurable.</b><br/>
   A local coding agent and two small libraries, kept as three independent repos.<br/><br/>
-  <img src="https://img.shields.io/badge/LangChain-A78BFA?style=flat-square&logoColor=0D1B33" alt="LangChain" />
   <img src="https://img.shields.io/badge/LangGraph-A78BFA?style=flat-square&logoColor=0D1B33" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/Deep%20Agents-A78BFA?style=flat-square&logoColor=0D1B33" alt="Deep Agents" />
 </p>
 
 <table>
