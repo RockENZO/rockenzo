@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Check local profile images and links
-        uses: RockENZO/readme-reality@d8f1d521c1f13c9916ae455222271e1b701b6f71 # v0.3.0
+        uses: RockENZO/readme-reality@bbff306efaf3b1adf3180fac2666794182bf9c65 # v0.3.2
         with:
           root: .
           readme: README.md
