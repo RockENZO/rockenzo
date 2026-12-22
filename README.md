@@ -1,10 +1,11 @@
 <p align="center">
-  <img src="B1T1.png" alt="Rock (Ge) Wang · Web Development · Scalable Applications · AI/ML" width="100%">
+  <a href="https://rockenzo.github.io/kinetic-portfolio/"><img src="B1T1.png" alt="Rock (Ge) Wang · Web Development · Scalable Applications · AI/ML" width="100%"></a>
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=rockenzo&label=Profile%20views&color=7c6cf0&style=flat-square" alt="Profile views" />
   <img src="https://img.shields.io/badge/Based%20in-Adelaide%2C%20AU-0D1B33?style=flat-square" alt="Based in Adelaide" />
+  <a href="https://rockenzo.github.io/kinetic-portfolio/"><img src="https://img.shields.io/badge/Portfolio-View%20live%20%E2%86%97-FF9F43?style=flat-square&labelColor=0D1B33" alt="Portfolio: View live ↗" /></a>
 </p>
 
 ---
